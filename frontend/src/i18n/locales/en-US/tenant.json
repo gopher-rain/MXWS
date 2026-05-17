@@ -1,0 +1,42 @@
+{
+  "title": "Tenant Management",
+  "metrics": {
+    "total": "Total Tenants"
+  },
+  "form": {
+    "name": "Tenant Name",
+    "namePlaceholder": "Enter tenant name",
+    "description": "Tenant Description",
+    "descriptionPlaceholder": "Enter tenant description (optional)",
+    "nameHint": "Name cannot be modified"
+  },
+  "modal": {
+    "createTitle": "Create Tenant",
+    "editTitle": "Edit Tenant",
+    "viewTitle": "Tenant Details",
+    "configTitle": "Tenant Settings",
+    "basicInfo": "Basic Information",
+    "userManagement": "User Management",
+    "menuPermissions": "Menu Permissions"
+  },
+  "toast": {
+    "created": "Tenant created successfully",
+    "updated": "Tenant updated successfully",
+    "deleted": "Tenant deleted successfully",
+    "enabled": "Tenant enabled successfully",
+    "disabled": "Tenant disabled successfully",
+    "menuSaved": "Menu permissions saved successfully",
+    "usersSaved": "User management saved successfully",
+    "fetchFailed": "Failed to fetch tenant list",
+    "createFailed": "Failed to create tenant",
+    "updateFailed": "Failed to update tenant",
+    "deleteFailed": "Failed to delete tenant",
+    "enableFailed": "Failed to enable tenant",
+    "disableFailed": "Failed to disable tenant",
+    "configFetchFailed": "Failed to fetch tenant configuration"
+  },
+  "transfer": {
+    "allUsers": "All Users",
+    "assignedUsers": "Assigned Users"
+  }
+}

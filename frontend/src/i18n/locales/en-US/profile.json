@@ -1,0 +1,52 @@
+{
+  "title": "Personal Settings",
+  "basicInfo": "Basic Information",
+  "securitySettings": "Security Settings",
+  "preferences": "Preferences",
+  "fields": {
+    "username": "Username",
+    "realName": "Name",
+    "realNamePlaceholder": "Enter name",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "phone": "Phone",
+    "phonePlaceholder": "Enter phone number",
+    "currentTenant": "Current Tenant",
+    "roles": "Roles"
+  },
+  "password": {
+    "title": "Login Password",
+    "hint": "Changing password regularly improves account security",
+    "change": "Change Password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter new password (min 6 characters)",
+    "confirmPassword": "Confirm New Password",
+    "confirmPasswordPlaceholder": "Enter new password again",
+    "minLength": "New password must be at least 6 characters"
+  },
+  "language": {
+    "title": "Language Preference",
+    "zhCN": "简体中文",
+    "enUS": "English"
+  },
+  "theme": {
+    "darkMode": "Dark Mode",
+    "darkModeHint": "Toggle display mode"
+  },
+  "modal": {
+    "editTitle": "Edit Personal Information",
+    "changePasswordTitle": "Change Password"
+  },
+  "actions": {
+    "save": "Save"
+  },
+  "toast": {
+    "infoUpdated": "Personal information updated",
+    "passwordChanged": "Password changed successfully",
+    "enterName": "Please enter name",
+    "enterPassword": "Please enter new password",
+    "passwordMismatch": "The two passwords do not match",
+    "updateFailed": "Update failed",
+    "changePasswordFailed": "Failed to change password"
+  }
+}

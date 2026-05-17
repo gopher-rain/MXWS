@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # PostgreSQL数据库
+  postgres:
+    image: postgres:16.10
+    container_name: mxws-postgres
+    environment:
+      - POSTGRES_USER=mxws
+      - POSTGRES_PASSWORD=mxws123
+      - POSTGRES_DB=mxws
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/scripts/init_db.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mxws"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - mxws-network
+
+  # Redis缓存
+  redis:
+    image: redis:7.4.5
+    container_name: mxws-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - mxws-network
+
+networks:
+  mxws-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  redis_data:

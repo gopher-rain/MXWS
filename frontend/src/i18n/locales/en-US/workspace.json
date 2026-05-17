@@ -1,0 +1,42 @@
+{
+  "title": "Workspace Management",
+  "metrics": {
+    "total": "Total Workspaces"
+  },
+  "form": {
+    "name": "Name",
+    "namePlaceholder": "Enter workspace name",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter workspace description",
+    "nameHint": "Name cannot be modified"
+  },
+  "modal": {
+    "createTitle": "Create Workspace",
+    "editTitle": "Edit Workspace",
+    "viewTitle": "Workspace Details",
+    "assignTitle": "Assign Users"
+  },
+  "toast": {
+    "created": "Workspace created successfully",
+    "updated": "Workspace information updated",
+    "deleted": "Workspace deleted successfully",
+    "enabled": "Workspace enabled successfully",
+    "disabled": "Workspace disabled successfully",
+    "assignSuccess": "Users assigned successfully",
+    "fetchFailed": "Failed to fetch workspace list",
+    "createFailed": "Failed to create workspace",
+    "updateFailed": "Failed to update workspace information",
+    "deleteFailed": "Failed to delete workspace",
+    "enableFailed": "Failed to enable workspace",
+    "disableFailed": "Failed to disable workspace",
+    "assignFailed": "Failed to assign users",
+    "fetchUsersFailed": "Failed to fetch workspace users"
+  },
+  "transfer": {
+    "availableUsers": "Available Users",
+    "assignedUsers": "Assigned Users"
+  },
+  "action": {
+    "assignUsers": "Assign Users"
+  }
+}

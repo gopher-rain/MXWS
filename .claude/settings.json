@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PGPASSWORD=mxws123 psql -h localhost -U mxws -d mxws -c \"ALTER TABLE t_role ADD COLUMN status SMALLINT NOT NULL DEFAULT 1;\")",
+      "Bash(PGPASSWORD=mxws123 psql -h localhost -U mxws -d mxws -c \"COMMENT ON COLUMN t_role.status IS '状态：1-启用，0-禁用';\")",
+      "Bash(PGPASSWORD=mxws123 psql -h localhost -U mxws -d mxws -c \"COMMENT ON COLUMN t_role.status IS 'status: 1-enabled, 0-disabled';\")",
+      "Bash(PGPASSWORD=mxws123 psql -h localhost -U mxws -d mxws -c \"UPDATE t_role SET status = 1 WHERE status IS NULL OR status = 0;\")",
+      "Bash(curl -s http://localhost:8015)",
+      "Bash(xxd)",
+      "Bash(python -c ' *)",
+      "Bash(git add *)"
+    ]
+  }
+}

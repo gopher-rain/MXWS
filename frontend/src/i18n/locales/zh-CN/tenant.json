@@ -1,0 +1,42 @@
+{
+  "title": "租户管理",
+  "metrics": {
+    "total": "租户总数"
+  },
+  "form": {
+    "name": "租户名称",
+    "namePlaceholder": "请输入租户名称",
+    "description": "租户描述",
+    "descriptionPlaceholder": "请输入租户描述（可选）",
+    "nameHint": "名称不可修改"
+  },
+  "modal": {
+    "createTitle": "新建租户",
+    "editTitle": "编辑租户",
+    "viewTitle": "租户详情",
+    "configTitle": "租户设置",
+    "basicInfo": "基本信息",
+    "userManagement": "用户管理",
+    "menuPermissions": "菜单权限"
+  },
+  "toast": {
+    "created": "租户创建成功",
+    "updated": "租户更新成功",
+    "deleted": "租户已删除",
+    "enabled": "租户已启用",
+    "disabled": "租户已禁用",
+    "menuSaved": "菜单权限设置成功",
+    "usersSaved": "用户管理设置成功",
+    "fetchFailed": "获取租户列表失败",
+    "createFailed": "租户创建失败",
+    "updateFailed": "租户更新失败",
+    "deleteFailed": "删除租户失败",
+    "enableFailed": "启用租户失败",
+    "disableFailed": "禁用租户失败",
+    "configFetchFailed": "获取租户配置信息失败"
+  },
+  "transfer": {
+    "allUsers": "所有用户",
+    "assignedUsers": "已分配用户"
+  }
+}

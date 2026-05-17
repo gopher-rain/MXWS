@@ -1,0 +1,49 @@
+{
+  "title": "角色权限",
+  "metrics": {
+    "total": "角色总数"
+  },
+  "form": {
+    "name": "角色名称",
+    "namePlaceholder": "请输入角色名称",
+    "code": "角色编码",
+    "description": "描述",
+    "descriptionPlaceholder": "请输入角色描述（可选）"
+  },
+  "modal": {
+    "createTitle": "新建角色",
+    "editTitle": "编辑角色",
+    "viewTitle": "角色详情",
+    "permTitle": "配置权限"
+  },
+  "permission": {
+    "selectAll": "全选",
+    "clearAll": "清空"
+  },
+  "module": {
+    "tenant": "租户管理",
+    "user": "用户管理",
+    "role": "角色管理",
+    "workspace": "工作空间管理",
+    "ontology": "本体管理",
+    "system": "系统管理"
+  },
+  "toast": {
+    "created": "角色创建成功",
+    "updated": "角色更新成功",
+    "deleted": "角色已删除",
+    "enabled": "角色已启用",
+    "disabled": "角色已禁用",
+    "permSaved": "权限配置已保存",
+    "fetchFailed": "获取角色列表失败",
+    "createFailed": "角色创建失败",
+    "updateFailed": "角色更新失败",
+    "deleteFailed": "删除角色失败",
+    "enableFailed": "启用角色失败",
+    "disableFailed": "禁用角色失败",
+    "permFailed": "配置权限失败"
+  },
+  "action": {
+    "configPerm": "配置权限"
+  }
+}

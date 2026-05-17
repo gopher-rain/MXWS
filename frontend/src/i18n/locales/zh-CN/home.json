@@ -1,0 +1,38 @@
+{
+  "welcome": "欢迎，{{name}}",
+  "platformDesc": "梦溪智源平台 · 企业级语义本体建模与管理平台",
+  "quickActions": "快捷操作",
+  "stats": {
+    "tenantCount": "租户数量",
+    "userCount": "用户数量",
+    "roleCount": "角色数量",
+    "workspaceCount": "工作空间数量",
+    "myWorkspaces": "我的工作空间",
+    "version": "系统版本",
+    "techStack": "技术栈",
+    "database": "数据库",
+    "status": "运行状态",
+    "running": "正常运行"
+  },
+  "menus": {
+    "tenant": "租户管理",
+    "user": "用户管理",
+    "role": "角色权限",
+    "workspace": "工作空间管理",
+    "profile": "个人设置"
+  },
+  "systemInfo": "系统信息",
+  "userInfo": {
+    "logout": "退出登录",
+    "profile": "个人设置"
+  },
+  "tenantSwitch": {
+    "label": "租户"
+  },
+  "workspaceSwitch": {
+    "label": "工作空间"
+  },
+  "footer": {
+    "copyright": "© 2026 梦溪智源平台 · 企业级语义本体建模平台"
+  }
+}

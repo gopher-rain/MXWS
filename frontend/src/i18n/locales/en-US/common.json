@@ -1,0 +1,98 @@
+{
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View Details",
+    "create": "Create",
+    "search": "Search",
+    "reset": "Reset",
+    "enable": "Enable",
+    "disable": "Disable",
+    "assign": "Assign",
+    "config": "Settings"
+  },
+  "status": {
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "all": "All"
+  },
+  "pagination": {
+    "total": "{{count}} records in total"
+  },
+  "toast": {
+    "success": "Operation successful",
+    "failed": "Operation failed",
+    "saving": "Saving...",
+    "loading": "Loading..."
+  },
+  "empty": {
+    "noData": "No data",
+    "noUsers": "No users",
+    "noTenants": "No tenants",
+    "noRoles": "No roles",
+    "noWorkspaces": "No workspaces",
+    "noAvailableUsers": "No available users",
+    "noAssignedUsers": "No assigned users",
+    "noMenus": "No menu permissions"
+  },
+  "confirm": {
+    "deleteTitle": "Confirm Delete",
+    "deleteMessage": "This action will permanently delete {{name}} and cannot be undone.",
+    "deleteConfirmHint": "Please enter {{field}} to confirm deletion:",
+    "deleteConfirmPlaceholder": "Please enter {{field}}"
+  },
+  "validation": {
+    "required": "This field is required",
+    "minLength": "Minimum length is {{min}} characters",
+    "confirmMatch": "The two inputs do not match",
+    "enterName": "Please enter name",
+    "enterPassword": "Please enter new password",
+    "passwordMismatch": "The two passwords do not match"
+  },
+  "app": {
+    "title": "MXWS Platform",
+    "subtitle": "Enterprise Semantic Ontology Modeling Platform",
+    "version": "System Version",
+    "techStack": "Tech Stack",
+    "database": "Database",
+    "status": "Status",
+    "running": "Running"
+  },
+  "table": {
+    "name": "Name",
+    "code": "Code",
+    "description": "Description",
+    "status": "Status",
+    "createTime": "Created At",
+    "actions": "Actions",
+    "username": "Username",
+    "userNo": "User No.",
+    "realName": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "userCount": "Users",
+    "currentUsers": "Users",
+    "maxUsers": "Max Users",
+    "tenantName": "Tenant Name",
+    "tenantCode": "Tenant Code",
+    "roleName": "Role Name",
+    "roleCode": "Role Code"
+  },
+  "metrics": {
+    "total": "Total",
+    "enabled": "Enabled",
+    "disabled": "Disabled"
+  },
+  "search": {
+    "placeholder": "Enter keywords...",
+    "label": "Keyword Search"
+  },
+  "transfer": {
+    "available": "Available",
+    "assigned": "Assigned",
+    "people": "users"
+  }
+}

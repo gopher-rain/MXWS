@@ -1,0 +1,52 @@
+{
+  "title": "个人设置",
+  "basicInfo": "基本信息",
+  "securitySettings": "安全设置",
+  "preferences": "偏好设置",
+  "fields": {
+    "username": "用户名",
+    "realName": "姓名",
+    "realNamePlaceholder": "请输入姓名",
+    "email": "邮箱",
+    "emailPlaceholder": "请输入邮箱",
+    "phone": "手机",
+    "phonePlaceholder": "请输入手机号",
+    "currentTenant": "当前租户",
+    "roles": "角色"
+  },
+  "password": {
+    "title": "登录密码",
+    "hint": "定期更换密码可以提高账户安全性",
+    "change": "修改密码",
+    "newPassword": "新密码",
+    "newPasswordPlaceholder": "请输入新密码（至少6位）",
+    "confirmPassword": "确认新密码",
+    "confirmPasswordPlaceholder": "请再次输入新密码",
+    "minLength": "新密码长度至少6位"
+  },
+  "language": {
+    "title": "语言偏好",
+    "zhCN": "简体中文",
+    "enUS": "English"
+  },
+  "theme": {
+    "darkMode": "深色模式",
+    "darkModeHint": "切换界面显示模式"
+  },
+  "modal": {
+    "editTitle": "编辑个人信息",
+    "changePasswordTitle": "修改密码"
+  },
+  "actions": {
+    "save": "保存"
+  },
+  "toast": {
+    "infoUpdated": "个人信息已更新",
+    "passwordChanged": "密码已修改",
+    "enterName": "请输入姓名",
+    "enterPassword": "请输入新密码",
+    "passwordMismatch": "两次输入的新密码不一致",
+    "updateFailed": "更新失败",
+    "changePasswordFailed": "修改密码失败"
+  }
+}

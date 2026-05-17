@@ -1,0 +1,723 @@
+/* HeroUI v3 Styles - includes Tailwind CSS v4 */
+@import "@heroui/styles/css";
+
+/* 自定义主题配置 - 覆盖HeroUI默认主题 */
+@theme {
+  --color-primary: #3b82f6;
+  --color-primary-50: rgba(59, 130, 246, 0.08);
+  --color-primary-100: rgba(59, 130, 246, 0.15);
+  --color-primary-200: rgba(59, 130, 246, 0.25);
+  --color-primary-300: rgba(59, 130, 246, 0.35);
+  --color-primary-400: rgba(59, 130, 246, 0.45);
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+
+  --color-secondary: #6366f1;
+  --color-secondary-50: rgba(99, 102, 241, 0.08);
+  --color-secondary-100: rgba(99, 102, 241, 0.15);
+  --color-secondary-200: rgba(99, 102, 241, 0.25);
+  --color-secondary-300: rgba(99, 102, 241, 0.35);
+  --color-secondary-400: rgba(99, 102, 241, 0.45);
+  --color-secondary-500: #6366f1;
+  --color-secondary-600: #4f46e5;
+  --color-secondary-700: #4338ca;
+  --color-secondary-800: #3730a3;
+  --color-secondary-900: #312e81;
+
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+/* 全局样式 */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background-color: #f5f5f5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 暗色模式 - 黑科技风格 */
+.dark body {
+  background-color: #0d0d1a;
+  color: #f0f0f5;
+}
+
+.dark .bg-gradient-to-br.from-gray-50.to-gray-100 {
+  background: linear-gradient(to bottom right, #0d0d1a, #151528) !important;
+}
+
+/* 暗色模式 - 蓝色渐变欢迎卡片（首页）- 霓虹发光 */
+.dark .bg-gradient-to-r.from-blue-600.via-blue-700.to-indigo-700 {
+  background: linear-gradient(to right, #1a1a3e, #252560, #3a3a8a) !important;
+  box-shadow: 0 0 40px rgba(99, 102, 241, 0.15), 0 0 80px rgba(0, 212, 255, 0.1) !important;
+}
+
+/* 暗色模式 - 登录页左侧装饰区域 - 霓虹渐变 */
+.dark .bg-gradient-to-br.from-blue-600.via-blue-700.to-indigo-800 {
+  background: linear-gradient(to bottom right, #1a1a3e, #252560, #2a2a6e) !important;
+}
+
+.dark .bg-white {
+  background-color: #151528 !important;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.08) !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #1a1a2e !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #252540 !important;
+}
+
+/* 暗色模式 - 彩色背景（霓虹色） */
+.dark .bg-blue-50 {
+  background-color: rgba(0, 212, 255, 0.15) !important;
+}
+
+.dark .bg-blue-100 {
+  background-color: rgba(0, 212, 255, 0.25) !important;
+}
+
+.dark .bg-cyan-50 {
+  background-color: rgba(34, 211, 238, 0.15) !important;
+}
+
+.dark .bg-cyan-100 {
+  background-color: rgba(34, 211, 238, 0.25) !important;
+}
+
+.dark .bg-purple-50 {
+  background-color: rgba(168, 85, 247, 0.15) !important;
+}
+
+.dark .bg-purple-100 {
+  background-color: rgba(168, 85, 247, 0.25) !important;
+}
+
+.dark .bg-indigo-50 {
+  background-color: rgba(129, 140, 248, 0.15) !important;
+}
+
+.dark .bg-indigo-100 {
+  background-color: rgba(129, 140, 248, 0.25) !important;
+}
+
+.dark .bg-orange-50 {
+  background-color: rgba(249, 115, 22, 0.15) !important;
+}
+
+.dark .bg-orange-100 {
+  background-color: rgba(249, 115, 22, 0.25) !important;
+}
+
+.dark .bg-red-50 {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+}
+
+.dark .border-red-100 {
+  border-color: rgba(239, 68, 68, 0.4) !important;
+}
+
+.dark .hover:border-gray-300:hover {
+  border-color: #5a5a7a !important;
+}
+
+.dark .hover:bg-blue-100:hover {
+  background-color: rgba(0, 212, 255, 0.3) !important;
+}
+
+.dark .hover:bg-cyan-100:hover {
+  background-color: rgba(34, 211, 238, 0.3) !important;
+}
+
+.dark .hover:bg-purple-100:hover {
+  background-color: rgba(168, 85, 247, 0.3) !important;
+}
+
+.dark .hover:bg-indigo-100:hover {
+  background-color: rgba(129, 140, 248, 0.3) !important;
+}
+
+.dark .hover:bg-orange-100:hover {
+  background-color: rgba(249, 115, 22, 0.3) !important;
+}
+
+.dark .text-gray-900 {
+  color: #f0f0f5 !important;
+}
+
+.dark .text-gray-800 {
+  color: #f0f0f5 !important;
+}
+
+/* 暗色模式 - Header 平台名称（霓虹发光） */
+.dark header span.text-gray-800 {
+  color: #00d4ff !important;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5) !important;
+}
+
+/* 暗色模式 - Header 样式（发光边框） */
+.dark header.bg-white {
+  background-color: #151528 !important;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.1) !important;
+}
+
+.dark header.border-b.border-gray-100 {
+  border-bottom-color: #3a3a5a !important;
+  box-shadow: 0 1px 20px rgba(0, 212, 255, 0.1) !important;
+}
+
+/* 暗色模式 - 用户下拉区域 hover 背景 */
+.dark header .hover:bg-gray-100:hover {
+  background-color: #252540 !important;
+}
+
+/* 暗色模式 - Avatar hover 效果 */
+.dark header .flex.items-center.gap-2.cursor-pointer:hover {
+  background-color: #252540 !important;
+}
+
+.dark .text-gray-700 {
+  color: #d0d0e0 !important;
+}
+
+.dark .text-gray-600 {
+  color: #a0a0b0 !important;
+}
+
+.dark .text-gray-500 {
+  color: #9090a0 !important;
+}
+
+.dark .text-gray-400 {
+  color: #7070a0 !important;
+}
+
+/* 暗色模式 - text-gray-300 用于图标等需要可见的元素 */
+.dark .text-gray-300 {
+  color: #5a5a7a !important;
+}
+
+.dark .border-gray-100 {
+  border-color: #3a3a5a !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #4a4a6a !important;
+}
+
+/* 暗色模式 - 分割线样式（更柔和） */
+.dark .divide-gray-100 > * + * {
+  border-top-color: #2a2a45 !important;
+}
+
+.dark .divide-gray-200 > * + * {
+  border-top-color: #3a3a5a !important;
+}
+
+.dark .divide-y > * + *,
+.dark tbody > tr + tr {
+  border-top-color: #2a2a45 !important;
+  border-top-width: 1px !important;
+}
+
+/* 暗色模式 - 表格分割线优化 */
+.dark table thead {
+  border-bottom-color: #3a3a5a !important;
+}
+
+.dark table tbody tr {
+  border-bottom-color: #2a2a45 !important;
+}
+
+.dark table tbody tr:last-child {
+  border-bottom-color: transparent !important;
+}
+
+/* 暗色模式 - hover:bg-gray-50/50 等半透明背景 */
+.dark .hover:bg-gray-50\/50:hover {
+  background-color: rgba(26, 26, 46, 0.5) !important;
+}
+
+/* 暗色模式 - 状态标签（霓虹色） */
+.dark .bg-green-100 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+.dark .text-green-700 {
+  color: #34d399 !important;
+}
+
+.dark .bg-red-100 {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+}
+
+.dark .text-red-700 {
+  color: #f87171 !important;
+}
+
+.dark .bg-blue-100 {
+  background-color: rgba(0, 212, 255, 0.15) !important;
+}
+
+.dark .text-blue-700 {
+  color: #00d4ff !important;
+}
+
+/* 暗色模式 - border-blue-300（霓虹边框） */
+.dark .border-blue-300 {
+  border-color: rgba(0, 212, 255, 0.4) !important;
+}
+
+.dark .bg-purple-100 {
+  background-color: rgba(168, 85, 247, 0.15) !important;
+}
+
+.dark .text-purple-700 {
+  color: #a855f7 !important;
+}
+
+/* 暗色模式 - 黄色警告区域 */
+.dark .bg-yellow-50 {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+}
+
+.dark .border-yellow-200 {
+  border-color: rgba(245, 158, 11, 0.4) !important;
+}
+
+.dark .text-orange-700 {
+  color: #fbbf24 !important;
+}
+
+/* 暗色模式 - 穿梭框选中状态（霓虹发光） */
+.dark .bg-blue-100.border-blue-300 {
+  background-color: rgba(0, 212, 255, 0.2) !important;
+  border-color: rgba(0, 212, 255, 0.5) !important;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.2) !important;
+}
+
+.dark .text-blue-600 {
+  color: #00d4ff !important;
+}
+
+.dark .bg-green-100.border-green-300 {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+  border-color: rgba(52, 211, 153, 0.5) !important;
+}
+
+.dark .text-green-600 {
+  color: #34d399 !important;
+}
+
+.dark .text-green-500 {
+  color: #34d399 !important;
+}
+
+/* 暗色模式 - hover:bg-blue-50, hover:bg-green-50 */
+.dark .hover:bg-blue-50:hover {
+  background-color: rgba(0, 212, 255, 0.1) !important;
+}
+
+.dark .hover:bg-green-50:hover {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+
+/* 暗色模式 - 绿色/红色背景的头部（已分配用户区域） */
+.dark .bg-green-50 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+
+.dark .border-green-200 {
+  border-color: rgba(52, 211, 153, 0.3) !important;
+}
+
+.dark .text-green-500 {
+  color: #34d399 !important;
+}
+
+.dark .hover:bg-gray-100:hover {
+  background-color: #252540 !important;
+}
+
+.dark .hover:bg-gray-50:hover {
+  background-color: #1a1a2e !important;
+}
+
+/* 暗色模式 - hover:bg-red-50 删除按钮悬停 */
+.dark .hover:bg-red-50:hover {
+  background-color: rgba(239, 68, 68, 0.2) !important;
+}
+
+/* 暗色模式 - text-red-500, text-red-600 */
+.dark .text-red-500 {
+  color: #f87171 !important;
+}
+
+.dark .text-red-600 {
+  color: #f87171 !important;
+}
+
+/* 暗色模式 - hover:text-red-600 */
+.dark .hover:text-red-600:hover {
+  color: #ef4444 !important;
+}
+
+/* 暗色模式 - text-purple-500（霓虹紫） */
+.dark .text-purple-500 {
+  color: #a855f7 !important;
+}
+
+/* 暗色模式 - indigo 颜色（工作空间模块） */
+.dark .text-indigo-600 {
+  color: #818cf8 !important;
+}
+
+.dark .text-indigo-500 {
+  color: #6366f1 !important;
+}
+
+.dark .bg-indigo-500 {
+  background-color: #4f46e5 !important;
+}
+
+.dark .hover:bg-indigo-600:hover {
+  background-color: #4338ca !important;
+}
+
+/* 暗色模式 - checkbox 边框 */
+.dark .border-gray-300 {
+  border-color: #4a4a6a !important;
+}
+
+.dark .hover:text-gray-700:hover {
+  color: #f0f0f5 !important;
+}
+
+.dark .hover:text-gray-600:hover {
+  color: #d0d0e0 !important;
+}
+
+/* 自定义滚动条（暗色模式） */
+.dark ::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #3a3a5a;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4a4a6a;
+}
+
+/* 侧边栏菜单项选中状态（霓虹蓝） */
+.sidebar-item-active {
+  background-color: rgba(59, 130, 246, 0.08);
+  color: #3b82f6;
+}
+
+.dark .sidebar-item-active {
+  background-color: rgba(0, 212, 255, 0.2);
+  color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+/* 输入框样式增强 */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="search"],
+textarea,
+select {
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+input[type="search"]:focus,
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  border-color: #3b82f6;
+}
+
+/* 暗色模式输入框（霓虹发光） */
+.dark input[type="text"],
+.dark input[type="password"],
+.dark input[type="email"],
+.dark input[type="number"],
+.dark input[type="search"],
+.dark textarea,
+.dark select {
+  background-color: #1a1a2e;
+  border-color: #3a3a5a;
+  color: #f0f0f5;
+}
+
+.dark input[type="text"]:focus,
+.dark input[type="password"]:focus,
+.dark input[type="email"]:focus,
+.dark input[type="number"]:focus,
+.dark input[type="search"]:focus,
+.dark textarea:focus,
+.dark select:focus {
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.2), 0 0 20px rgba(0, 212, 255, 0.1);
+  border-color: #00d4ff;
+}
+
+/* 表格样式 */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table th {
+  font-weight: 600;
+  text-align: left;
+}
+
+table td {
+  text-align: left;
+}
+
+table tr:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.dark table tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* 按钮样式增强 */
+button {
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* 卡片阴影（霓虹发光） */
+.card-shadow {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+.dark .card-shadow {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.1), 0 0 40px rgba(99, 102, 241, 0.05);
+}
+
+/* 渐变背景 */
+.gradient-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+}
+
+/* 文字颜色 */
+.text-primary {
+  color: #3b82f6;
+}
+
+/* 背景颜色 */
+.bg-primary-light {
+  background-color: rgba(59, 130, 246, 0.08);
+}
+
+/* HeroUI Button 样式覆盖 */
+.btn-primary {
+  background-color: #3b82f6 !important;
+  color: white !important;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb !important;
+}
+
+.btn-outline {
+  background-color: transparent !important;
+  border: 1px solid #e5e7eb !important;
+  color: #374151 !important;
+}
+
+.btn-outline:hover {
+  background-color: #f3f4f6 !important;
+}
+
+.dark .btn-outline {
+  border-color: #3a3a5a !important;
+  color: #d0d0e0 !important;
+}
+
+.dark .btn-outline:hover {
+  background-color: #252540 !important;
+}
+
+/* HeroUI Card 样式覆盖（霓虹边框） */
+.card-bordered {
+  border: 1px solid #e5e7eb !important;
+}
+
+.dark .card-bordered {
+  border-color: #3a3a5a !important;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.08) !important;
+}
+
+/* HeroUI Input 样式覆盖 */
+.input-styled {
+  background-color: #f9fafb !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 0.75rem !important;
+  padding: 0.75rem 1rem !important;
+}
+
+.input-styled:focus {
+  background-color: white !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15) !important;
+}
+
+.dark .input-styled {
+  background-color: #1a1a2e !important;
+  border-color: #3a3a5a !important;
+  color: #f0f0f5 !important;
+}
+
+.dark .input-styled:focus {
+  background-color: #252540 !important;
+  border-color: #00d4ff !important;
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.2), 0 0 20px rgba(0, 212, 255, 0.1) !important;
+}
+
+/* Modal 样式覆盖（霓虹发光） */
+.modal-backdrop {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+.modal-dialog {
+  background-color: white !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+.dark .modal-dialog {
+  background-color: #151528 !important;
+  border: 1px solid #3a3a5a !important;
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.15), 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Dropdown 样式覆盖（霓虹边框） */
+.dropdown-menu {
+  background-color: white !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  padding: 0.5rem !important;
+  min-width: 10rem !important;
+}
+
+.dropdown-item {
+  padding: 0.5rem 0.75rem !important;
+  border-radius: 0.5rem !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.dropdown-item:hover {
+  background-color: #f3f4f6 !important;
+}
+
+.dark .dropdown-menu {
+  background-color: #151528 !important;
+  border-color: #3a3a5a !important;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.1), 0 10px 15px -3px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dark .dropdown-item:hover {
+  background-color: #252540 !important;
+}
+
+/* Chip 样式覆盖（霓虹色） */
+.chip-success {
+  background-color: #dcfce7 !important;
+  color: #166534 !important;
+}
+
+.chip-danger {
+  background-color: #fee2e2 !important;
+  color: #991b1b !important;
+}
+
+.chip-warning {
+  background-color: #fef3c7 !important;
+  color: #92400e !important;
+}
+
+.chip-info {
+  background-color: #dbeafe !important;
+  color: #1e40af !important;
+}
+
+.dark .chip-success {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+  color: #34d399 !important;
+  box-shadow: 0 0 8px rgba(52, 211, 153, 0.2) !important;
+}
+
+.dark .chip-danger {
+  background-color: rgba(239, 68, 68, 0.2) !important;
+  color: #f87171 !important;
+  box-shadow: 0 0 8px rgba(248, 113, 113, 0.2) !important;
+}
+
+.dark .chip-warning {
+  background-color: rgba(245, 158, 11, 0.2) !important;
+  color: #fbbf24 !important;
+}
+
+.dark .chip-info {
+  background-color: rgba(0, 212, 255, 0.2) !important;
+  color: #00d4ff !important;
+  box-shadow: 0 0 8px rgba(0, 212, 255, 0.2) !important;
+}
+
+/* Spinner 样式 */
+.spinner-primary {
+  color: #3b82f6 !important;
+}
+
+/* Avatar 样式 */
+.avatar-gradient {
+  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%) !important;
+}
+
+/* Toast 动画 */
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

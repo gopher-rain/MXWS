@@ -1,0 +1,49 @@
+{
+  "title": "Role & Permissions",
+  "metrics": {
+    "total": "Total Roles"
+  },
+  "form": {
+    "name": "Role Name",
+    "namePlaceholder": "Enter role name",
+    "code": "Role Code",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter role description (optional)"
+  },
+  "modal": {
+    "createTitle": "Create Role",
+    "editTitle": "Edit Role",
+    "viewTitle": "Role Details",
+    "permTitle": "Configure Permissions"
+  },
+  "permission": {
+    "selectAll": "Select All",
+    "clearAll": "Clear All"
+  },
+  "module": {
+    "tenant": "Tenant Management",
+    "user": "User Management",
+    "role": "Role Management",
+    "workspace": "Workspace Management",
+    "ontology": "Ontology Management",
+    "system": "System Management"
+  },
+  "toast": {
+    "created": "Role created successfully",
+    "updated": "Role updated successfully",
+    "deleted": "Role deleted successfully",
+    "enabled": "Role enabled successfully",
+    "disabled": "Role disabled successfully",
+    "permSaved": "Permissions saved successfully",
+    "fetchFailed": "Failed to fetch role list",
+    "createFailed": "Failed to create role",
+    "updateFailed": "Failed to update role",
+    "deleteFailed": "Failed to delete role",
+    "enableFailed": "Failed to enable role",
+    "disableFailed": "Failed to disable role",
+    "permFailed": "Failed to configure permissions"
+  },
+  "action": {
+    "configPerm": "Configure Permissions"
+  }
+}

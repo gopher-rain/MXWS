@@ -1,0 +1,42 @@
+{
+  "title": "工作空间管理",
+  "metrics": {
+    "total": "工作空间总数"
+  },
+  "form": {
+    "name": "名称",
+    "namePlaceholder": "请输入工作空间名称",
+    "description": "描述",
+    "descriptionPlaceholder": "请输入工作空间描述",
+    "nameHint": "名称不可修改"
+  },
+  "modal": {
+    "createTitle": "新建工作空间",
+    "editTitle": "编辑工作空间",
+    "viewTitle": "工作空间详情",
+    "assignTitle": "分配用户"
+  },
+  "toast": {
+    "created": "工作空间创建成功",
+    "updated": "工作空间信息已更新",
+    "deleted": "工作空间已删除",
+    "enabled": "工作空间已启用",
+    "disabled": "工作空间已禁用",
+    "assignSuccess": "用户分配成功",
+    "fetchFailed": "获取工作空间列表失败",
+    "createFailed": "工作空间创建失败",
+    "updateFailed": "工作空间信息更新失败",
+    "deleteFailed": "删除工作空间失败",
+    "enableFailed": "启用工作空间失败",
+    "disableFailed": "禁用工作空间失败",
+    "assignFailed": "用户分配失败",
+    "fetchUsersFailed": "获取工作空间用户失败"
+  },
+  "transfer": {
+    "availableUsers": "可分配用户",
+    "assignedUsers": "已分配用户"
+  },
+  "action": {
+    "assignUsers": "分配用户"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "User Management",
+  "metrics": {
+    "total": "Total Users"
+  },
+  "form": {
+    "username": "Username",
+    "usernamePlaceholder": "Enter username",
+    "userNo": "User No.",
+    "userNoPlaceholder": "Enter user number",
+    "realName": "Name",
+    "realNamePlaceholder": "Enter name",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "phone": "Phone",
+    "phonePlaceholder": "Enter phone number"
+  },
+  "modal": {
+    "createTitle": "Create User",
+    "editTitle": "Edit User",
+    "viewTitle": "User Details",
+    "assignTitle": "Add Users to Current Tenant",
+    "resetPasswordTitle": "Confirm Password Reset",
+    "resetPasswordMessage": "Are you sure you want to reset password for \"{{name}}\"?"
+  },
+  "toast": {
+    "created": "User created successfully! Initial password: 123456",
+    "updated": "User information updated",
+    "deleted": "User deleted successfully",
+    "enabled": "User enabled successfully",
+    "disabled": "User disabled successfully",
+    "passwordReset": "Password reset to initial password: 123456",
+    "passwordUpdated": "Password reset successfully",
+    "assignSuccess": "User assignment updated: {{addMsg}}{{removeMsg}}",
+    "noChanges": "No changes to save",
+    "fetchFailed": "Failed to fetch user list",
+    "createFailed": "Failed to create user",
+    "updateFailed": "Failed to update user information",
+    "deleteFailed": "Failed to delete user",
+    "enableFailed": "Failed to enable user",
+    "disableFailed": "Failed to disable user",
+    "resetFailed": "Failed to reset password",
+    "assignFailed": "Failed to assign users"
+  },
+  "transfer": {
+    "availableUsers": "Available Users",
+    "assignedUsers": "Assigned Users",
+    "addHint": "Will add {{count}} users",
+    "removeHint": "Will remove {{count}} users"
+  },
+  "detail": {
+    "passwordReset": "Password Reset",
+    "newPassword": "New Password",
+    "passwordHint": "Please record the new password, it cannot be viewed again after closing",
+    "noTenant": "No tenant assigned",
+    "noRole": "No role assigned"
+  },
+  "action": {
+    "addUser": "Add User",
+    "resetPassword": "Reset Password"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "welcome": "Welcome, {{name}}",
+  "platformDesc": "MXWS Platform · Enterprise Semantic Ontology Modeling Platform",
+  "quickActions": "Quick Actions",
+  "stats": {
+    "tenantCount": "Tenant Count",
+    "userCount": "User Count",
+    "roleCount": "Role Count",
+    "workspaceCount": "Workspace Count",
+    "myWorkspaces": "My Workspaces",
+    "version": "System Version",
+    "techStack": "Tech Stack",
+    "database": "Database",
+    "status": "Status",
+    "running": "Running"
+  },
+  "menus": {
+    "tenant": "Tenant Management",
+    "user": "User Management",
+    "role": "Role & Permissions",
+    "workspace": "Workspace Management",
+    "profile": "Personal Settings"
+  },
+  "systemInfo": "System Information",
+  "userInfo": {
+    "logout": "Logout",
+    "profile": "Personal Settings"
+  },
+  "tenantSwitch": {
+    "label": "Tenant"
+  },
+  "workspaceSwitch": {
+    "label": "Workspace"
+  },
+  "footer": {
+    "copyright": "© 2026 MXWS Platform · Enterprise Semantic Ontology Modeling Platform"
+  }
+}

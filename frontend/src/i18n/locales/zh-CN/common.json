@@ -1,0 +1,98 @@
+{
+  "actions": {
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "edit": "编辑",
+    "view": "查看详情",
+    "create": "新建",
+    "search": "搜索",
+    "reset": "重置",
+    "enable": "启用",
+    "disable": "禁用",
+    "assign": "分配",
+    "config": "设置"
+  },
+  "status": {
+    "enabled": "启用",
+    "disabled": "禁用",
+    "all": "全部"
+  },
+  "pagination": {
+    "total": "共 {{count}} 条记录"
+  },
+  "toast": {
+    "success": "操作成功",
+    "failed": "操作失败",
+    "saving": "正在保存...",
+    "loading": "加载中..."
+  },
+  "empty": {
+    "noData": "暂无数据",
+    "noUsers": "暂无用户",
+    "noTenants": "暂无租户",
+    "noRoles": "暂无角色",
+    "noWorkspaces": "暂无工作空间",
+    "noAvailableUsers": "暂无可用用户",
+    "noAssignedUsers": "暂无已分配用户",
+    "noMenus": "暂无菜单权限"
+  },
+  "confirm": {
+    "deleteTitle": "确认删除",
+    "deleteMessage": "此操作将永久删除 {{name}}，且不可恢复。",
+    "deleteConfirmHint": "请输入 {{field}} 以确认删除：",
+    "deleteConfirmPlaceholder": "请输入 {{field}}"
+  },
+  "validation": {
+    "required": "此项为必填项",
+    "minLength": "长度至少 {{min}} 位",
+    "confirmMatch": "两次输入不一致",
+    "enterName": "请输入姓名",
+    "enterPassword": "请输入新密码",
+    "passwordMismatch": "两次输入的新密码不一致"
+  },
+  "app": {
+    "title": "梦溪智源平台",
+    "subtitle": "企业级语义本体建模与管理平台",
+    "version": "系统版本",
+    "techStack": "技术栈",
+    "database": "数据库",
+    "status": "运行状态",
+    "running": "正常运行"
+  },
+  "table": {
+    "name": "名称",
+    "code": "编码",
+    "description": "描述",
+    "status": "状态",
+    "createTime": "创建时间",
+    "actions": "操作",
+    "username": "用户名",
+    "userNo": "用户编号",
+    "realName": "姓名",
+    "email": "邮箱",
+    "phone": "手机",
+    "userCount": "用户数",
+    "currentUsers": "用户配额",
+    "maxUsers": "最大用户数",
+    "tenantName": "租户名称",
+    "tenantCode": "租户编码",
+    "roleName": "角色名称",
+    "roleCode": "角色编码"
+  },
+  "metrics": {
+    "total": "总数",
+    "enabled": "已启用",
+    "disabled": "已禁用"
+  },
+  "search": {
+    "placeholder": "请输入关键词...",
+    "label": "关键词搜索"
+  },
+  "transfer": {
+    "available": "可添加",
+    "assigned": "已分配",
+    "people": "人"
+  }
+}
